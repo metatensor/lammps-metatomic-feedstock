@@ -6,8 +6,10 @@ github_actions:
   triggers:
   - push
   - pull_request
-  free_disk_space: [apt, cache, docker]
+
+workflow_settings:
   store_build_artifacts: true
+  free_disk_space: quick
 
 provider:
   linux_64: github_actions

@@ -1,3 +1,5 @@
+DOCKER_PLATFORM:
+- linux/aarch64
 c_compiler:
 - gcc
 c_compiler_version:
@@ -7,8 +9,7 @@ c_stdlib:
 c_stdlib_version:
 - '2.17'
 channel_sources:
-- conda-forge
-- metatensor
+- metatensor, conda-forge
 channel_targets:
 - metatensor main
 cuda_compiler:
@@ -24,7 +25,7 @@ docker_image:
 kokkos_arch:
 - None
 libtorch:
-- '2.13'
+- '2.15'
 mpi:
 - mpich
 mpich:

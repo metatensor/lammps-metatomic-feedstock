@@ -47,6 +47,10 @@ source:
   git_url: https://github.com/metatensor/lammps.git
   git_rev: {{ git_rev }}
   depth: 1
+  patches:
+    # nvcc 13.4 needs the `template` keyword to parse these calls inside the
+    # range-for loops of a class template
+    - nvcc-template-keyword.patch
 
 
 build:

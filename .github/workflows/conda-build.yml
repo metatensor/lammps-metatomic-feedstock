@@ -29,7 +29,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -42,7 +42,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -55,7 +55,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -68,7 +68,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -81,7 +81,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -94,7 +94,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -107,7 +107,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -120,7 +120,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -133,7 +133,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -146,7 +146,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -159,7 +159,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -172,7 +172,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -185,7 +185,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -198,7 +198,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -211,7 +211,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -224,7 +224,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -237,7 +237,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -250,7 +250,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -263,7 +263,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -276,7 +276,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -289,241 +289,241 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archADA89mpimpich
-            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h8f8ee4f6
+          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archADA89mpimpich
+            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h3f1ab074
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archADA89mpinompi
-            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_he0944b89
+          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archADA89mpinompi
+            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h921c3cce
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archADA89mpiopenmpi
-            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h84026d4f
+          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archADA89mpiopenmpi
+            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h84731d12
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archAMPERE80mpimpich
-            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_hd9f5279e
+          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archAMPERE80mpimpich
+            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h82cafdb0
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archAMPERE80mpinompi
-            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_hb084592f
+          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archAMPERE80mpinompi
+            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h30ee1d35
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archAMPERE80mpiopenmpi
-            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_hf8db47b4
+          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archAMPERE80mpiopenmpi
+            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_hcd0f0604
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archAMPERE86mpimpich
-            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h95c77d37
+          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archAMPERE86mpimpich
+            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h6fb6b83e
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archAMPERE86mpinompi
-            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h65c7c366
+          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archAMPERE86mpinompi
+            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_hae69ac7d
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archAMPERE86mpiopenmpi
-            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h5ad43cd7
+          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archAMPERE86mpiopenmpi
+            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_hfe74c607
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archBLACKWELL100mpimpich
-            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h429d1348
+          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archBLACKWELL100mpimpich
+            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h201700e0
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archBLACKWELL100mpinompi
-            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_ha071ede7
+          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archBLACKWELL100mpinompi
+            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_hc11457ca
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archBLACKWELL100mpiopenmpi
-            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_hbf785cc4
+          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archBLACKWELL100mpiopenmpi
+            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_he73ae91b
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archBLACKWELL120mpimpich
-            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h2f1f6501
+          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archBLACKWELL120mpimpich
+            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h978054d6
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archBLACKWELL120mpinompi
-            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_hab86ec96
+          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archBLACKWELL120mpinompi
+            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h67f99cfd
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archBLACKWELL120mpiopenmpi
-            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h180c0673
+          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archBLACKWELL120mpiopenmpi
+            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h8814f457
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archHOPPER90mpimpich
-            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h83563e9d
+          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archHOPPER90mpimpich
+            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h957d7703
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archHOPPER90mpinompi
-            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h3582c76c
+          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archHOPPER90mpinompi
+            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h54747c18
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-latest']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archHOPPER90mpiopenmpi
-            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_hdcc88ffa
+          - CONFIG: linux_64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archHOPPER90mpiopenmpi
+            CONFIG_SHORT: linux_64_c_compiler_version15c_stdlib_ve_h61af9274
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-x86_64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -536,7 +536,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -549,7 +549,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -562,7 +562,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -575,7 +575,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -588,7 +588,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -601,7 +601,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -614,7 +614,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -627,7 +627,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -640,7 +640,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -653,7 +653,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -666,7 +666,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -679,7 +679,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -692,7 +692,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -705,7 +705,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -718,7 +718,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -731,7 +731,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -744,7 +744,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -757,7 +757,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -770,7 +770,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -783,7 +783,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -796,241 +796,241 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archADA89mpimpich
-            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h31bc37f3
+          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archADA89mpimpich
+            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h7c2f8d79
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archADA89mpinompi
-            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h0cdf481b
+          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archADA89mpinompi
+            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h1a4ebf71
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archADA89mpiopenmpi
-            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_he2019b0a
+          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archADA89mpiopenmpi
+            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_ha9086539
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archAMPERE80mpimpich
-            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h024c2933
+          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archAMPERE80mpimpich
+            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h6c51c6e0
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archAMPERE80mpinompi
-            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_hb5aa1423
+          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archAMPERE80mpinompi
+            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h07729da5
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archAMPERE80mpiopenmpi
-            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_hdfd37ca7
+          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archAMPERE80mpiopenmpi
+            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h7977c4d9
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archAMPERE86mpimpich
-            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h7a1b1e21
+          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archAMPERE86mpimpich
+            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_heca6d3af
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archAMPERE86mpinompi
-            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h1ae31600
+          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archAMPERE86mpinompi
+            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h39005b0a
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archAMPERE86mpiopenmpi
-            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h9df3289f
+          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archAMPERE86mpiopenmpi
+            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_hca68fc4c
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archBLACKWELL100mpimpich
-            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_hce13d92a
+          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archBLACKWELL100mpimpich
+            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h7068e454
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archBLACKWELL100mpinompi
-            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h035177db
+          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archBLACKWELL100mpinompi
+            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_hf226ecf8
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archBLACKWELL100mpiopenmpi
-            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h29185041
+          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archBLACKWELL100mpiopenmpi
+            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h53a787d1
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archBLACKWELL120mpimpich
-            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_ha744a2f3
+          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archBLACKWELL120mpimpich
+            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h8c0c020a
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archBLACKWELL120mpinompi
-            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h510ee2c1
+          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archBLACKWELL120mpinompi
+            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h40462fdd
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archBLACKWELL120mpiopenmpi
-            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h701116db
+          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archBLACKWELL120mpiopenmpi
+            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h5885e1a6
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archHOPPER90mpimpich
-            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h26e7b2c5
+          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archHOPPER90mpimpich
+            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h6f276dd6
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archHOPPER90mpinompi
-            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_ha8fdddb5
+          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archHOPPER90mpinompi
+            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h8b02a76a
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
             runs_on: ['ubuntu-24.04-arm']
             tools_install_dir: ~/miniforge3
-          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.0cxx_compiler_version15kokkos_archHOPPER90mpiopenmpi
-            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_h29fb3988
+          - CONFIG: linux_aarch64_c_compiler_version15c_stdlib_version2.28cuda_compiler_version13.4cxx_compiler_version15kokkos_archHOPPER90mpiopenmpi
+            CONFIG_SHORT: linux_aarch64_c_compiler_version15c_stdl_hc24dafaa
             DOCKER_IMAGE: quay.io/condaforge/linux-anvil-aarch64:alma8
             STORE_BUILD_ARTIFACTS: True
             UPLOAD_PACKAGES: True
             build_workspace_dir: build_artifacts
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: ubuntu
             pagefile_size: 0
             resize_partitions: False
@@ -1042,7 +1042,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: ~/miniforge3/conda-bld
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: macos
             pagefile_size: 0
             resize_partitions: False
@@ -1054,7 +1054,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: ~/miniforge3/conda-bld
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: macos
             pagefile_size: 0
             resize_partitions: False
@@ -1066,7 +1066,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: ~/miniforge3/conda-bld
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: macos
             pagefile_size: 0
             resize_partitions: False
@@ -1078,7 +1078,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: ~/miniforge3/conda-bld
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: macos
             pagefile_size: 0
             resize_partitions: False
@@ -1090,7 +1090,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: ~/miniforge3/conda-bld
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: macos
             pagefile_size: 0
             resize_partitions: False
@@ -1102,7 +1102,7 @@ jobs:
             UPLOAD_PACKAGES: True
             build_workspace_dir: ~/miniforge3/conda-bld
             docker_run_args: 
-            free_disk_space: max
+            free_disk_space: quick
             os: macos
             pagefile_size: 0
             resize_partitions: False
@@ -1126,6 +1126,8 @@ jobs:
       run: |
         if [[ "$(uname -m)" == "x86_64" ]]; then
           docker run --rm --privileged multiarch/qemu-user-static:register --reset --credential yes
+        elif [[ "$(uname -m)" == "aarch64" ]]; then
+          docker run --rm --privileged --entrypoint /opt/docker/bin/register-binfmt ${{ matrix.DOCKER_IMAGE }} aarch64
         fi
 
     - name: Build on Linux
@@ -1267,7 +1269,7 @@ jobs:
         fi
 
     - name: Store conda build artifacts
-      uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       if: ${{ always() && steps.prepare-artifacts.outcome == 'success' && steps.prepare-artifacts.outputs.BLD_ARTIFACT_PATH != '' }}
       with:
         name: ${{ steps.prepare-artifacts.outputs.BLD_ARTIFACT_NAME }}
@@ -1277,7 +1279,7 @@ jobs:
       continue-on-error: true
 
     - name: Store conda work directory artifacts
-      uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       if: ${{ always() && steps.prepare-artifacts.outcome == 'success' && steps.prepare-artifacts.outputs.WRK_ARTIFACT_PATH != '' }}
       with:
         name: ${{ steps.prepare-artifacts.outputs.WRK_ARTIFACT_NAME }}
@@ -1287,7 +1289,7 @@ jobs:
       continue-on-error: true
 
     - name: Store conda build environment artifacts
-      uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+      uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
       # only relevant if build failed, see above
       if: ${{ always() && steps.prepare-artifacts.outcome == 'success' && steps.prepare-artifacts.outputs.ENV_ARTIFACT_PATH != '' }}
       with:

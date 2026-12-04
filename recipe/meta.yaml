@@ -7,7 +7,7 @@
 # changing the `version`
 {% set git_rev_count = "2" %}
 
-{% set build = 0 %}
+{% set build = 1 %}
 
 # Use a higher build number for prefered variants, to ensure that they are
 # picked first by conda's solver, and installed where the platform supports it.
@@ -47,6 +47,10 @@ source:
   git_url: https://github.com/metatensor/lammps.git
   git_rev: {{ git_rev }}
   depth: 1
+  patches:
+    # nvcc 13.4 needs the `template` keyword to parse these calls inside the
+    # range-for loops of a class template
+    - 0001-nvcc-template-keyword.patch
 
 
 build:

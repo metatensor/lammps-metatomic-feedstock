@@ -1,0 +1,26 @@
+diff --git a/src/KOKKOS/fix_metatomic_kokkos.cpp b/src/KOKKOS/fix_metatomic_kokkos.cpp
+index e9fe60e..70d3563 100644
+--- a/src/KOKKOS/fix_metatomic_kokkos.cpp
++++ b/src/KOKKOS/fix_metatomic_kokkos.cpp
+@@ -97,7 +97,7 @@ void FixMetatomicKokkos<DeviceType>::init() {
+     // request NL with the new adaptor
+     auto requested_nl = mta_data->model->run_method("requested_neighbor_lists");
+     for (const auto& ivalue: requested_nl.toList()) {
+-        auto options = ivalue.get().toCustomClass<metatomic_torch::NeighborListOptionsHolder>();
++        auto options = ivalue.get().template toCustomClass<metatomic_torch::NeighborListOptionsHolder>();
+         auto cutoff = options->engine_cutoff(mta_data->evaluation_options->length_unit());
+         assert(cutoff <= mta_data->max_cutoff);
+ 
+diff --git a/src/KOKKOS/pair_metatomic_kokkos.cpp b/src/KOKKOS/pair_metatomic_kokkos.cpp
+index 83a62e3..acc6ce3 100644
+--- a/src/KOKKOS/pair_metatomic_kokkos.cpp
++++ b/src/KOKKOS/pair_metatomic_kokkos.cpp
+@@ -84,7 +84,7 @@ void PairMetatomicKokkos<DeviceType>::init_style() {
+     // request NL with the new adaptor
+     auto requested_nl = mta_data->model->run_method("requested_neighbor_lists");
+     for (const auto& ivalue: requested_nl.toList()) {
+-        auto options = ivalue.get().toCustomClass<metatomic_torch::NeighborListOptionsHolder>();
++        auto options = ivalue.get().template toCustomClass<metatomic_torch::NeighborListOptionsHolder>();
+         auto cutoff = options->engine_cutoff(mta_data->evaluation_options->length_unit());
+         assert(cutoff <= mta_data->max_cutoff);
+ 
